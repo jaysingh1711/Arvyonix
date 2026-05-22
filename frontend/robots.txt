@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Link to your XML sitemap
+Sitemap: https://www.arvionyx.in/sitemap.xml
