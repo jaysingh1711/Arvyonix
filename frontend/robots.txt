@@ -1,5 +1,11 @@
 User-agent: *
 Allow: /
 
-# Link to your XML sitemap
+# Block irrelevant files from crawling
+Disallow: /logo-export.html
+
+# Crawl-delay hint (optional, respected by some bots)
+Crawl-delay: 1
+
+# Sitemap location
 Sitemap: https://www.arvionyx.in/sitemap.xml
